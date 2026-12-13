@@ -977,14 +977,17 @@ button {
     background: rgba(0, 0, 0, 0.25);
   }
 
-  .lightbox-prev {
+.lightbox-prev {
     left: 0;
-  }
+}
 
-  .lightbox-next {
+.lightbox-next {
     right: 0;
-  }
+}
+     
+  }  /* END OF MOBILE SECTION */
 
+   
    
 /* =========================================
    MOBILE LIGHTBOX - LANDSCAPE
@@ -1033,7 +1036,8 @@ button {
         right: 2px;
     }
 
-}
+} /* END LANDSCAPE */
+
 
 
 
