@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photography portfolio exploring the night sky, deep space and landscapes.">
+  <title>Astro Photography | Exploring the Night Sky</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="home">
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    
+    <span>PHOTOGRAPHY</span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">ASTROPHOTOGRAPHY · DEEP SPACE · LANDSCAPES</p>
+
+      <h1>Exploring the<br><em>Night Sky</em></h1>
+
+      <p class="hero-copy">
+        A collection of moments beneath the stars, distant galaxies
+        and the quiet beauty of our world.
+      </p>
+
+      <a class="button button-light" href="#collections">
+        Explore the portfolio <span>↗</span>
+      </a>
+    </div>
+
+    <a class="scroll-cue" href="#collections">
+      SCROLL TO EXPLORE <span>↓</span>
+    </a>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section class="section collections-section" id="collections">
+
+    <div class="section-heading">
+      <p class="eyebrow">THE PORTFOLIO</p>
+      <h2>Explore the collections</h2>
+      <p>Three perspectives, connected by curiosity and a love of the natural world.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <a class="category-card category-milky"
+         href="milky-way.html"
+         data-cover="milky-way">
+        <div class="category-card-content">
+          <span>01 / COLLECTION</span>
+          <h3>Milky Way<br>Photography</h3>
+          <b>Explore collection ↗</b>
+        </div>
+      </a>
+
+      <a class="category-card category-deep"
+         href="deep-space.html"
+         data-cover="deep-space">
+        <div class="category-card-content">
+          <span>02 / COLLECTION</span>
+          <h3>Deep Space<br>Photography</h3>
+          <b>Explore collection ↗</b>
+        </div>
+      </a>
+
+      <a class="category-card category-land"
+         href="landscape.html"
+         data-cover="landscape">
+        <div class="category-card-content">
+          <span>03 / COLLECTION</span>
+          <h3>Landscape<br>Photography</h3>
+          <b>Explore collection ↗</b>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FEATURED PHOTOGRAPHS -->
+  <section class="section featured-section">
+
+    <div class="section-heading heading-row">
+      <div>
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Featured photographs</h2>
+      </div>
+
+      <p>A selection from across the collections.</p>
+    </div>
+
+    <div class="photo-grid featured-grid" id="featured-grid"></div>
+
+    <p class="empty-note" id="featured-empty">
+      Your featured photographs will appear here once you add photographs
+      and select them in script.js.
+    </p>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section section" id="about">
+
+    <div class="about-image-wrap">
+      <img
+        src="assets/profile/profile.jpg"
+        alt="Portrait of the photographer"
+        loading="lazy"
+        onerror="this.style.display='none'">
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow">BEHIND THE CAMERA</p>
+
+      <h2>Looking closer.<br><em>Seeing further.</em></h2>
+
+      <p>
+        I'm a photographer drawn to the night sky, the scale of deep space
+        and the quiet details of the landscapes around us.
+        Through photography, I try to preserve the feeling of standing
+        beneath a vast sky and discovering something new in a familiar place.
+      </p>
+
+      <p>
+        Each image is an invitation to pause, look up and explore.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section section" id="contact">
+
+    <p class="eyebrow">LET'S CONNECT</p>
+
+    <h2>
+      Have a project in mind<br>
+      or simply love the stars?
+    </h2>
+
+    <p>
+      For collaborations, print enquiries or a conversation about photography,
+      get in touch.
+    </p>
+
+    <a class="button button-dark"
+       href="https://www.instagram.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Find me on Instagram ↗
+    </a>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <a class="brand" href="index.html">
+    ASTRAL
+    <span>PHOTOGRAPHY</span>
+  </a>
+
+  <span>
+    © <span data-year></span> Astro Photography. All rights reserved.
+  </span>
+
+  <a href="https://www.instagram.com/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Instagram ↗
+  </a>
+
+</footer>
+
+<!-- SHARED LIGHTBOX -->
+<div class="lightbox"
+     id="lightbox"
+     aria-hidden="true"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Photograph viewer">
+
+  <button class="lightbox-close" aria-label="Close">×</button>
+
+  <button class="lightbox-arrow lightbox-prev"
+          aria-label="Previous photograph">‹</button>
+
+  <figure class="lightbox-figure">
+
+    <img class="lightbox-image" src="" alt="">
+
+    <figcaption>
+      <div>
+        <strong class="lightbox-title"></strong>
+        <p class="lightbox-description"></p>
+      </div>
+
+      <span class="lightbox-counter"></span>
+    </figcaption>
+
+  </figure>
+
+  <button class="lightbox-arrow lightbox-next"
+          aria-label="Next photograph">›</button>
+
+</div>
+
+</body>
+</html>

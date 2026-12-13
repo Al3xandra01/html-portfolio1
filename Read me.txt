@@ -1,0 +1,217 @@
+
+ASTRAL PHOTOGRAPHY
+SETUP AND PHOTO MANAGEMENT
+========================================
+
+1. OPEN THE WEBSITE
+----------------------------------------
+
+1. Open Visual Studio Code.
+2. Select File > Open Folder.
+3. Select the astral-photography folder.
+4. Make sure Live Server is installed.
+5. Right-click index.html.
+6. Select Open with Live Server.
+
+The website will open in your browser.
+
+Use Live Server rather than opening the HTML files
+directly from Windows.
+
+
+2. ADD PHOTOGRAPHS
+----------------------------------------
+
+Every photograph requires two files:
+
+A. A WebP thumbnail.
+B. An original full-resolution JPG.
+
+Place the thumbnail in the appropriate folder:
+
+Milky Way:
+assets/thumbnails/milky-way/
+
+Deep Space:
+assets/thumbnails/deep-space/
+
+Landscape:
+assets/thumbnails/landscape/
+
+Place the original JPG in:
+
+Milky Way:
+assets/originals/milky-way/
+
+Deep Space:
+assets/originals/deep-space/
+
+Landscape:
+assets/originals/landscape/
+
+
+3. ADD A PHOTOGRAPH TO JAVASCRIPT
+----------------------------------------
+
+Open script.js.
+
+Find PHOTO_COLLECTIONS.
+
+Add your photograph to the appropriate array.
+
+Example:
+
+{
+    id: "mw-001",
+    title: "Milky Way over Lemnos",
+    description: "The Milky Way above the sand dunes of Gomati, Lemnos.",
+    thumbnail: "mw-001.webp",
+    original: "mw-001.jpg",
+    alt: "Milky Way above the sand dunes"
+}
+
+Make sure the filenames match your actual files.
+
+Use a unique ID for every photograph.
+
+Save script.js and refresh your browser.
+
+The photograph will automatically appear
+in the appropriate gallery.
+
+You do not need to modify HTML or CSS.
+
+
+4. SELECT FEATURED PHOTOGRAPHS
+----------------------------------------
+
+Find FEATURED_PHOTOS in script.js.
+
+There are exactly 10 references.
+
+Change the example IDs to the IDs of your photographs.
+
+Example:
+
+{ category: "milky-way", id: "mw-001" },
+{ category: "deep-space", id: "ds-004" },
+{ category: "landscape", id: "land-002" }
+
+Available categories:
+
+"milky-way"
+"deep-space"
+"landscape"
+
+The homepage retrieves the photographs
+automatically from your main collections.
+
+You do not need to add the photograph twice.
+
+Make sure all 10 IDs exist in your collections.
+
+
+5. CHANGE THE HOMEPAGE BACKGROUND
+----------------------------------------
+
+Prepare a WebP image.
+
+Place it inside:
+
+assets/thumbnails/featured/
+
+Default filename:
+
+hero.webp
+
+To use another filename, change:
+
+heroImage:
+
+inside SITE_SETTINGS in script.js.
+
+
+6. CHANGE CATEGORY COVER PHOTOGRAPHS
+----------------------------------------
+
+Place your three WebP cover photographs inside:
+
+assets/thumbnails/featured/
+
+Default filenames:
+
+milky-way-cover.webp
+deep-space-cover.webp
+landscape-cover.webp
+
+Change the paths in SITE_SETTINGS if necessary.
+
+
+7. CHANGE YOUR ABOUT PORTRAIT
+----------------------------------------
+
+Replace:
+
+assets/profile/profile.jpg
+
+with your portrait.
+
+Keep the filename profile.jpg.
+
+Alternatively, change the image path
+inside index.html.
+
+
+8. CHANGE INSTAGRAM
+----------------------------------------
+
+Open the HTML files.
+
+Search for:
+
+https://www.instagram.com/
+
+Replace it with your actual Instagram profile URL.
+
+This updates the Instagram links.
+
+To add an email contact link, use:
+
+mailto:you@example.com
+
+
+9. IMAGE OPTIMIZATION
+----------------------------------------
+
+Use WebP for gallery thumbnails.
+
+Recommended thumbnail width:
+Approximately 1200–1800 pixels.
+
+Keep your original JPG photographs
+at their full resolution.
+
+Never overwrite or resize your original files.
+
+The website loads thumbnails in the gallery.
+
+Full-resolution JPG files are requested
+only when someone opens a photograph.
+
+Large original files (50–60 MB) may take
+some time to load depending on the visitor's
+internet connection.
+
+
+10. IMPORTANT
+----------------------------------------
+
+- All three galleries support unlimited photographs.
+- All collections start empty.
+- Every photograph is entered only once.
+- Featured photographs reuse existing entries.
+- Missing featured IDs are safely ignored.
+- No HTML or CSS modifications are required
+  when adding new photographs.
+- Keep filenames consistent and use unique IDs.
+- Use Live Server to run the website.
