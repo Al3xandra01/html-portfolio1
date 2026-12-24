@@ -992,42 +992,69 @@ button {
    
    
 /* =========================================
-   MOBILE LIGHTBOX - LANDSCAPE
+   MOBILE LANDSCAPE LIGHTBOX
 ========================================= */
 
 @media (max-width: 850px) and (orientation: landscape) {
 
     .lightbox {
-        padding: 0 55px;
+        padding: 38px 45px 8px;
+        align-items: center;
+        justify-content: center;
     }
 
     .lightbox-figure {
         width: 100%;
         height: 100%;
-        padding: 35px 0 5px;
+        max-width: 100%;
+        max-height: 100%;
         gap: 5px;
+        justify-content: center;
     }
 
     .lightbox-image {
         width: 100%;
-        height: 76dvh;
-        max-height: 76dvh;
+        height: 100%;
+        max-width: 100%;
+        max-height: calc(100dvh - 85px);
+
         object-fit: contain;
+        flex: 1;
+        min-height: 0;
     }
 
     .lightbox-figure figcaption {
-        max-height: 18dvh;
-        overflow-y: auto;
+        width: 100%;
+        padding: 0 8px;
+        gap: 10px;
+        flex-shrink: 0;
+    }
+
+    .lightbox-title {
+        font-size: 13px;
+    }
+
+    .lightbox-description {
+        font-size: 9px;
+        margin-top: 2px;
+    }
+
+    .lightbox-counter {
+        font-size: 10px;
     }
 
     .lightbox-close {
         top: 2px;
-        right: 8px;
+        right: 10px;
+        font-size: 30px;
+        z-index: 20;
     }
 
     .lightbox-arrow {
+        width: 35px;
+        height: 55px;
         font-size: 34px;
-        width: 40px;
+        z-index: 10;
     }
 
     .lightbox-prev {
@@ -1038,7 +1065,7 @@ button {
         right: 2px;
     }
 
-} /* END LANDSCAPE */
+}
 
 
 
