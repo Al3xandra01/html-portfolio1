@@ -1013,15 +1013,16 @@ button {
     }
 
     .lightbox-image {
-        width: 100%;
-        height: 100%;
-        max-width: 100%;
-        max-height: calc(100dvh - 85px);
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 85px);
 
-        object-fit: contain;
-        flex: 1;
-        min-height: 0;
-    }
+    object-fit: contain;
+    flex-shrink: 1;
+    min-height: 0;
+}
 
     .lightbox-figure figcaption {
         width: 100%;
