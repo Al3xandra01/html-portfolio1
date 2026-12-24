@@ -1155,6 +1155,58 @@ function setupLightbox() {
     box.querySelector(".lightbox-close")
         .addEventListener("click", closeLightbox);
 
+// =====================================
+// MOBILE SWIPE NAVIGATION
+// =====================================
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+const swipeThreshold = 50;
+
+box.addEventListener("touchstart", event => {
+
+    if (event.touches.length !== 1) return;
+
+    touchStartX = event.changedTouches[0].screenX;
+    touchStartY = event.changedTouches[0].screenY;
+
+}, { passive: true });
+
+
+box.addEventListener("touchend", event => {
+
+    if (event.changedTouches.length !== 1) return;
+
+    const touchEndX = event.changedTouches[0].screenX;
+    const touchEndY = event.changedTouches[0].screenY;
+
+    const diffX = touchEndX - touchStartX;
+    const diffY = touchEndY - touchStartY;
+
+    // Ignore vertical scrolling and small movements.
+
+    if (
+        Math.abs(diffX) > swipeThreshold &&
+        Math.abs(diffX) > Math.abs(diffY)
+    ) {
+
+        if (diffX < 0) {
+
+            // Swipe left = next photograph
+            moveLightbox(1);
+
+        } else {
+
+            // Swipe right = previous photograph
+            moveLightbox(-1);
+
+        }
+
+    }
+
+}, { passive: true });
+   
 
     // Previous button.
 
