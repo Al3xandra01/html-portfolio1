@@ -952,6 +952,8 @@ button {
     touch-action: none;
     user-select: none;
     -webkit-user-drag: none;
+   transform-origin: center center;
+    cursor: grab;
   }
 
   .lightbox-figure figcaption {
