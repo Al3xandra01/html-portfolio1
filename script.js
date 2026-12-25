@@ -1051,6 +1051,9 @@ function updateLightbox() {
 
     const image = box.querySelector(".lightbox-image");
 
+   // Reset zoom when opening another photograph.
+resetZoom();
+
 
     // Request original image only when needed.
 
@@ -1155,57 +1158,174 @@ function setupLightbox() {
     box.querySelector(".lightbox-close")
         .addEventListener("click", closeLightbox);
 
+
+   
 // =====================================
-// MOBILE SWIPE NAVIGATION
+// MOBILE SWIPE + PINCH-TO-ZOOM
 // =====================================
 
-let touchStartX = 0;
-let touchStartY = 0;
+const image = box.querySelector(".lightbox-image");
+
+let pointers = new Map();
+
+let zoomScale = 1;
+let translateX = 0;
+let translateY = 0;
+
+let startX = 0;
+let startY = 0;
+
+let startDistance = 0;
+let startScale = 1;
+
+let startTranslateX = 0;
+let startTranslateY = 0;
+
+let pinchCenterX = 0;
+let pinchCenterY = 0;
 
 const swipeThreshold = 50;
+const maxZoom = 4;
 
-box.addEventListener("touchstart", event => {
+function applyZoom() {
+    image.style.transform =
+        `translate(${translateX}px, ${translateY}px) scale(${zoomScale})`;
+}
 
-    if (event.touches.length !== 1) return;
+function resetZoom() {
+    zoomScale = 1;
+    translateX = 0;
+    translateY = 0;
 
-    touchStartX = event.changedTouches[0].screenX;
-    touchStartY = event.changedTouches[0].screenY;
+    image.style.transform = "none";
+}
 
-}, { passive: true });
+image.addEventListener("pointerdown", event => {
 
+    image.setPointerCapture(event.pointerId);
 
-box.addEventListener("touchend", event => {
+    pointers.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY
+    });
 
-    if (event.changedTouches.length !== 1) return;
+    if (pointers.size === 1) {
 
-    const touchEndX = event.changedTouches[0].screenX;
-    const touchEndY = event.changedTouches[0].screenY;
+        startX = event.clientX;
+        startY = event.clientY;
 
-    const diffX = touchEndX - touchStartX;
-    const diffY = touchEndY - touchStartY;
+        startTranslateX = translateX;
+        startTranslateY = translateY;
 
-    // Ignore vertical scrolling and small movements.
+    }
 
-    if (
-        Math.abs(diffX) > swipeThreshold &&
-        Math.abs(diffX) > Math.abs(diffY)
-    ) {
+    if (pointers.size === 2) {
 
-        if (diffX < 0) {
+        const points = [...pointers.values()];
 
-            // Swipe left = next photograph
-            moveLightbox(1);
+        startDistance = Math.hypot(
+            points[1].x - points[0].x,
+            points[1].y - points[0].y
+        );
 
-        } else {
+        startScale = zoomScale;
 
-            // Swipe right = previous photograph
-            moveLightbox(-1);
+        startTranslateX = translateX;
+        startTranslateY = translateY;
+
+        pinchCenterX = (points[0].x + points[1].x) / 2;
+        pinchCenterY = (points[0].y + points[1].y) / 2;
+
+    }
+
+});
+
+image.addEventListener("pointermove", event => {
+
+    if (!pointers.has(event.pointerId)) return;
+
+    pointers.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY
+    });
+
+    if (pointers.size === 2) {
+
+        const points = [...pointers.values()];
+
+        const distance = Math.hypot(
+            points[1].x - points[0].x,
+            points[1].y - points[0].y
+        );
+
+        zoomScale = Math.min(
+            maxZoom,
+            Math.max(1, startScale * distance / startDistance)
+        );
+
+        translateX = startTranslateX;
+        translateY = startTranslateY;
+
+        applyZoom();
+
+        return;
+    }
+
+    if (pointers.size === 1 && zoomScale > 1) {
+
+        translateX =
+            startTranslateX + event.clientX - startX;
+
+        translateY =
+            startTranslateY + event.clientY - startY;
+
+        applyZoom();
+
+    }
+
+});
+
+function finishPointer(event) {
+
+    if (!pointers.has(event.pointerId)) return;
+
+    const startPoint = pointers.get(event.pointerId);
+
+    pointers.delete(event.pointerId);
+
+    if (pointers.size === 0 && zoomScale === 1) {
+
+        const diffX = event.clientX - startX;
+        const diffY = event.clientY - startY;
+
+        if (
+            Math.abs(diffX) > swipeThreshold &&
+            Math.abs(diffX) > Math.abs(diffY)
+        ) {
+
+            moveLightbox(diffX < 0 ? 1 : -1);
 
         }
 
     }
 
-}, { passive: true });
+}
+
+image.addEventListener("pointerup", finishPointer);
+
+image.addEventListener("pointercancel", event => {
+
+    pointers.delete(event.pointerId);
+
+});
+
+image.addEventListener("lostpointercapture", event => {
+
+    pointers.delete(event.pointerId);
+
+});
+
+
    
 
     // Previous button.
