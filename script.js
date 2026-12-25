@@ -563,16 +563,414 @@ const PHOTO_COLLECTIONS = {
 
     "landscape": [
 
-        // Example:
-        //
-        // {
-        //     id: "land-001",
-        //     title: "The Quiet Coast",
-        //     description: "A quiet stretch of coastline at dusk.",
-        //     thumbnail: "land-001.webp",
-        //     original: "land-001.jpg",
-        //     alt: "Rocky coastline beneath an evening sky"
-        // }
+        {
+    id: "land-001",
+    title: "",
+    description: "",
+    thumbnail: "land-001.jpg",
+    original: "land-001.jpg",
+    alt: ""
+},
+{
+    id: "land-002",
+    title: "",
+    description: "",
+    thumbnail: "land-002.jpg",
+    original: "land-002.jpg",
+    alt: ""
+},
+{
+    id: "land-003",
+    title: "",
+    description: "",
+    thumbnail: "land-003.jpg",
+    original: "land-003.jpg",
+    alt: ""
+},
+{
+    id: "land-004",
+    title: "",
+    description: "",
+    thumbnail: "land-004.jpg",
+    original: "land-004.jpg",
+    alt: ""
+},
+{
+    id: "land-005",
+    title: "",
+    description: "",
+    thumbnail: "land-005.jpg",
+    original: "land-005.jpg",
+    alt: ""
+},
+{
+    id: "land-006",
+    title: "",
+    description: "",
+    thumbnail: "land-006.jpg",
+    original: "land-006.jpg",
+    alt: ""
+},
+{
+    id: "land-007",
+    title: "",
+    description: "",
+    thumbnail: "land-007.jpg",
+    original: "land-007.jpg",
+    alt: ""
+},
+{
+    id: "land-008",
+    title: "",
+    description: "",
+    thumbnail: "land-008.jpg",
+    original: "land-008.jpg",
+    alt: ""
+},
+{
+    id: "land-009",
+    title: "",
+    description: "",
+    thumbnail: "land-009.jpg",
+    original: "land-009.jpg",
+    alt: ""
+},
+{
+    id: "land-010",
+    title: "",
+    description: "",
+    thumbnail: "land-010.jpg",
+    original: "land-010.jpg",
+    alt: ""
+},
+{
+    id: "land-011",
+    title: "",
+    description: "",
+    thumbnail: "land-011.jpg",
+    original: "land-011.jpg",
+    alt: ""
+},
+{
+    id: "land-012",
+    title: "",
+    description: "",
+    thumbnail: "land-012.jpg",
+    original: "land-012.jpg",
+    alt: ""
+},
+{
+    id: "land-013",
+    title: "",
+    description: "",
+    thumbnail: "land-013.jpg",
+    original: "land-013.jpg",
+    alt: ""
+},
+{
+    id: "land-014",
+    title: "",
+    description: "",
+    thumbnail: "land-014.jpg",
+    original: "land-014.jpg",
+    alt: ""
+},
+{
+    id: "land-015",
+    title: "",
+    description: "",
+    thumbnail: "land-015.jpg",
+    original: "land-015.jpg",
+    alt: ""
+},
+{
+    id: "land-016",
+    title: "",
+    description: "",
+    thumbnail: "land-016.jpg",
+    original: "land-016.jpg",
+    alt: ""
+},
+{
+    id: "land-017",
+    title: "",
+    description: "",
+    thumbnail: "land-017.jpg",
+    original: "land-017.jpg",
+    alt: ""
+},
+{
+    id: "land-018",
+    title: "",
+    description: "",
+    thumbnail: "land-018.jpg",
+    original: "land-018.jpg",
+    alt: ""
+},
+{
+    id: "land-019",
+    title: "",
+    description: "",
+    thumbnail: "land-019.jpg",
+    original: "land-019.jpg",
+    alt: ""
+},
+{
+    id: "land-020",
+    title: "",
+    description: "",
+    thumbnail: "land-020.jpg",
+    original: "land-020.jpg",
+    alt: ""
+},
+{
+    id: "land-021",
+    title: "",
+    description: "",
+    thumbnail: "land-021.jpg",
+    original: "land-021.jpg",
+    alt: ""
+},
+{
+    id: "land-022",
+    title: "",
+    description: "",
+    thumbnail: "land-022.jpg",
+    original: "land-022.jpg",
+    alt: ""
+},
+{
+    id: "land-023",
+    title: "",
+    description: "",
+    thumbnail: "land-023.jpg",
+    original: "land-023.jpg",
+    alt: ""
+},
+{
+    id: "land-024",
+    title: "",
+    description: "",
+    thumbnail: "land-024.jpg",
+    original: "land-024.jpg",
+    alt: ""
+},
+{
+    id: "land-025",
+    title: "",
+    description: "",
+    thumbnail: "land-025.jpg",
+    original: "land-025.jpg",
+    alt: ""
+},
+{
+    id: "land-026",
+    title: "",
+    description: "",
+    thumbnail: "land-026.jpg",
+    original: "land-026.jpg",
+    alt: ""
+},
+{
+    id: "land-027",
+    title: "",
+    description: "",
+    thumbnail: "land-027.jpg",
+    original: "land-027.jpg",
+    alt: ""
+},
+{
+    id: "land-028",
+    title: "",
+    description: "",
+    thumbnail: "land-028.jpg",
+    original: "land-028.jpg",
+    alt: ""
+},
+{
+    id: "land-029",
+    title: "",
+    description: "",
+    thumbnail: "land-029.jpg",
+    original: "land-029.jpg",
+    alt: ""
+},
+{
+    id: "land-030",
+    title: "",
+    description: "",
+    thumbnail: "land-030.jpg",
+    original: "land-030.jpg",
+    alt: ""
+},
+{
+    id: "land-031",
+    title: "",
+    description: "",
+    thumbnail: "land-031.jpg",
+    original: "land-031.jpg",
+    alt: ""
+},
+{
+    id: "land-032",
+    title: "",
+    description: "",
+    thumbnail: "land-032.jpg",
+    original: "land-032.jpg",
+    alt: ""
+},
+{
+    id: "land-033",
+    title: "",
+    description: "",
+    thumbnail: "land-033.jpg",
+    original: "land-033.jpg",
+    alt: ""
+},
+{
+    id: "land-034",
+    title: "",
+    description: "",
+    thumbnail: "land-034.jpg",
+    original: "land-034.jpg",
+    alt: ""
+},
+{
+    id: "land-035",
+    title: "",
+    description: "",
+    thumbnail: "land-035.jpg",
+    original: "land-035.jpg",
+    alt: ""
+},
+{
+    id: "land-036",
+    title: "",
+    description: "",
+    thumbnail: "land-036.jpg",
+    original: "land-036.jpg",
+    alt: ""
+},
+{
+    id: "land-037",
+    title: "",
+    description: "",
+    thumbnail: "land-037.jpg",
+    original: "land-037.jpg",
+    alt: ""
+},
+{
+    id: "land-038",
+    title: "",
+    description: "",
+    thumbnail: "land-038.jpg",
+    original: "land-038.jpg",
+    alt: ""
+},
+{
+    id: "land-039",
+    title: "",
+    description: "",
+    thumbnail: "land-039.jpg",
+    original: "land-039.jpg",
+    alt: ""
+},
+{
+    id: "land-040",
+    title: "",
+    description: "",
+    thumbnail: "land-040.jpg",
+    original: "land-040.jpg",
+    alt: ""
+},
+{
+    id: "land-041",
+    title: "",
+    description: "",
+    thumbnail: "land-041.jpg",
+    original: "land-041.jpg",
+    alt: ""
+},
+{
+    id: "land-042",
+    title: "",
+    description: "",
+    thumbnail: "land-042.jpg",
+    original: "land-042.jpg",
+    alt: ""
+},
+{
+    id: "land-043",
+    title: "",
+    description: "",
+    thumbnail: "land-043.jpg",
+    original: "land-043.jpg",
+    alt: ""
+},
+{
+    id: "land-044",
+    title: "",
+    description: "",
+    thumbnail: "land-044.jpg",
+    original: "land-044.jpg",
+    alt: ""
+},
+{
+    id: "land-045",
+    title: "",
+    description: "",
+    thumbnail: "land-045.jpg",
+    original: "land-045.jpg",
+    alt: ""
+},
+{
+    id: "land-046",
+    title: "",
+    description: "",
+    thumbnail: "land-046.jpg",
+    original: "land-046.jpg",
+    alt: ""
+},
+{
+    id: "land-047",
+    title: "",
+    description: "",
+    thumbnail: "land-047.jpg",
+    original: "land-047.jpg",
+    alt: ""
+},
+{
+    id: "land-048",
+    title: "",
+    description: "",
+    thumbnail: "land-048.jpg",
+    original: "land-048.jpg",
+    alt: ""
+},
+{
+    id: "land-049",
+    title: "",
+    description: "",
+    thumbnail: "land-049.jpg",
+    original: "land-049.jpg",
+    alt: ""
+},
+{
+    id: "land-050",
+    title: "",
+    description: "",
+    thumbnail: "land-050.jpg",
+    original: "land-050.jpg",
+    alt: ""
+},
+{
+    id: "land-051",
+    title: "",
+    description: "",
+    thumbnail: "land-051.jpg",
+    original: "land-051.jpg",
+    alt: ""
+}
 
     ]
 
