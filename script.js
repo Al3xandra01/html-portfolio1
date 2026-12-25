@@ -569,7 +569,7 @@ const PHOTO_COLLECTIONS = {
     description: "",
     thumbnail: "land-001.jpg",
     original: "land-001.jpg",
-    alt: ""
+    alt: "Landscape"
 },
 {
     id: "land-002",
