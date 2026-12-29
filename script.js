@@ -972,6 +972,56 @@ const PHOTO_COLLECTIONS = {
     alt: ""
 }
 
+{
+    id: "land-052",
+    title: "",
+    description: "",
+    thumbnail: "land-052.jpg",
+    original: "land-052.jpg",
+    alt: ""
+},
+{
+    id: "land-053",
+    title: "",
+    description: "",
+    thumbnail: "land-053.jpg",
+    original: "land-053.jpg",
+    alt: ""
+},
+{
+    id: "land-054",
+    title: "",
+    description: "",
+    thumbnail: "land-054.jpg",
+    original: "land-054.jpg",
+    alt: ""
+},
+{
+    id: "land-055",
+    title: "",
+    description: "",
+    thumbnail: "land-055.jpg",
+    original: "land-055.jpg",
+    alt: ""
+},
+{
+    id: "land-056",
+    title: "",
+    description: "",
+    thumbnail: "land-056.jpg",
+    original: "land-056.jpg",
+    alt: ""
+},
+{
+    id: "land-057",
+    title: "",
+    description: "",
+    thumbnail: "land-057.jpg",
+    original: "land-057.jpg",
+    alt: ""
+},
+       
+
     ]
 
 };
@@ -1008,9 +1058,6 @@ const FEATURED_PHOTOS = [
     { category: "deep-space", id: "ds-002" },
     { category: "deep-space", id: "ds-003" },
 
-    { category: "landscape", id: "land-001" },
-    { category: "landscape", id: "land-002" },
-    { category: "landscape", id: "land-003" }
 
 ];
 
