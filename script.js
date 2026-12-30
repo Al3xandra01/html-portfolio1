@@ -27,7 +27,7 @@ const PHOTO_COLLECTIONS = {
     {
             id: "mw-001",
             title: "Milky",
-            description: "Milky way painting my favorite beach.\nLocation:Fanaraki Beach, Lemnos.\nStacked photos.",
+            description: "The Milky Way painting the sand dunes.\nLocation:Simos Beach, Lemnos.\nStacked photos.",
             thumbnail: "mw-001.jpg",
             original: "mw-001.jpg",
             alt: "Milky Way night sky"
