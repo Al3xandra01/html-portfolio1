@@ -27,7 +27,7 @@ const PHOTO_COLLECTIONS = {
     {
             id: "mw-001",
             title: "Milky",
-            description: "The Milky Way painting the sand dunes.\nLocation:Simos Beach, Elafonisos.\nStacked photos.",
+            description: "The Milky Way painting the sand dunes.\nLocation:Simos Beach, Elafonisos.\nStacked photos, total exposure time: 200 sec ",
             thumbnail: "mw-001.jpg",
             original: "mw-001.jpg",
             alt: "Milky Way night sky"
@@ -41,10 +41,10 @@ const PHOTO_COLLECTIONS = {
        {
         id: "mw-002",
         title: "Milky Way Over My Favorite Beach",
-        description: "Stargazing. /nLocation: Simos Beach, Elafonisos",
+        description: "Stargazing. /nLocation: Simos Beach, Elafonisos./n Exposure time: 25 sec, ISO:2000, f/1.4 ",
         thumbnail: "mw-002.jpg",
         original: "mw-002.jpg",
-        alt:"Fanaraki"
+        alt:""
        },
  {
         id: "mw-003",
