@@ -27,7 +27,7 @@ const PHOTO_COLLECTIONS = {
     {
             id: "mw-001",
             title: "Milky",
-            description: "Milky way painting my favorite beach.\nLocation:Fanaraki Beach, Lemnos.\nCamera: Canon 6D Mark II\nLens: Sigma 14mm f/1.8 Art\nExposure: 25s at f/2.8, ISO 3200.\nDimitris",
+            description: "Milky way painting my favorite beach.\nLocation:Fanaraki Beach, Lemnos.\nStacked photos.,
             thumbnail: "mw-001.jpg",
             original: "mw-001.jpg",
             alt: "Milky Way night sky"
