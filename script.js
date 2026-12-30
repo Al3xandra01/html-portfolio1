@@ -41,7 +41,7 @@ const PHOTO_COLLECTIONS = {
        {
         id: "mw-002",
         title: "Milky Way Over My Favorite Beach",
-        description: "Stargazing. /nLocation: Simos Beach, Elafonisos./n Exposure time: 25 sec, ISO:2000, f/1.4 ",
+        description: "Stargazing. \nLocation: Simos Beach, Elafonisos.\n Exposure time: 25 sec, ISO:2000, f/1.4 ",
         thumbnail: "mw-002.jpg",
         original: "mw-002.jpg",
         alt:""
