@@ -141,8 +141,8 @@ const PHOTO_COLLECTIONS = {
 },
 {
     id: "mw-014",
-    title: "A standing rock of memories\nLocation:Dafni,Lemnos\n stacked photo",
-    description: "",
+    title: "",
+    description: "A standing rock of memories\nLocation: Dafni, Lemnos",
     thumbnail: "mw-014.jpg",
     original: "mw-014.jpg",
     alt: "Milky Way night sky"
